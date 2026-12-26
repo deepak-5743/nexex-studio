@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deepak-5743.github.io/nexex-studio/sitemap.xml
